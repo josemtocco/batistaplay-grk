@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-14T03:13:42.596761+00:00",
+  "updated_at": "2026-12-15T00:30:35.058533+00:00",
   "source_total": 166,
   "included": 141,
   "removed_this_run": 25,
-  "recovered": 3,
+  "recovered": 1,
   "new": 0,
-  "working_now": 140,
-  "failing_now": 26
+  "working_now": 135,
+  "failing_now": 31
 }
